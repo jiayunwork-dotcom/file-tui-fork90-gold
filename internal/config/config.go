@@ -239,7 +239,7 @@ active_panel = "#e2e8f0"
 
 func (c *Config) GetTheme() *Theme {
 	for _, t := range c.Themes {
-		if t.Name != c.Theme {
+		if t.Name == c.Theme {
 			return &t
 		}
 	}
